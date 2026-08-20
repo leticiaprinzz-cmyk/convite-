@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090014">
+<title>Festa Anos 80 ✦ Convite</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Pacifico&family=Space+Mono:wght@400;700&display=swap');
+*{box-sizing:border-box;scroll-behavior:smooth}
+:root{--pink:#ff2bbf;--cyan:#21e6ff;--yellow:#ffe600;--purple:#8c3cff;--bg:#05000d}
+body{margin:0;background:var(--bg);color:#fff;font-family:'Space Mono',monospace;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-2;background:
+radial-gradient(circle at 15% 15%,rgba(255,43,191,.18),transparent 28%),
+radial-gradient(circle at 85% 25%,rgba(33,230,255,.15),transparent 30%),
+linear-gradient(#05000d,#0a0016 55%,#020006)}
+body:after{content:"";position:fixed;left:0;right:0;bottom:0;height:45vh;z-index:-1;opacity:.28;
+background-image:linear-gradient(rgba(33,230,255,.5) 1px,transparent 1px),linear-gradient(90deg,rgba(255,43,191,.5) 1px,transparent 1px);
+background-size:42px 42px;transform:perspective(280px) rotateX(58deg);transform-origin:bottom}
+nav{position:fixed;top:0;left:0;right:0;z-index:20;padding:12px 18px;display:flex;justify-content:center;gap:8px;flex-wrap:wrap;background:rgba(5,0,13,.78);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,43,191,.4)}
+nav a{color:#fff;text-decoration:none;font-size:11px;padding:8px 10px;border:1px solid transparent;border-radius:999px}
+nav a:hover{border-color:var(--cyan);color:var(--cyan);box-shadow:0 0 12px var(--cyan)}
+section{max-width:980px;margin:auto;padding:92px 20px 70px}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding-top:125px}
+.badge{font-size:clamp(12px,3vw,18px);letter-spacing:4px}
+.neon80{font-family:'Bebas Neue';font-size:clamp(92px,24vw,250px);line-height:.78;margin:25px 0 5px;color:#fff;text-shadow:0 0 5px #fff,0 0 18px var(--cyan),0 0 35px var(--pink);letter-spacing:5px}
+.script{font-family:'Pacifico';font-size:clamp(42px,10vw,92px);color:var(--yellow);text-shadow:0 0 10px #ff8c00,0 0 24px var(--yellow);transform:rotate(-5deg)}
+.lead{max-width:680px;margin:28px auto;line-height:1.8;font-size:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;color:#fff;border:1px solid var(--pink);padding:14px 22px;border-radius:8px;background:rgba(255,43,191,.08);box-shadow:0 0 12px rgba(255,43,191,.6);cursor:pointer;font-family:inherit;font-weight:bold;transition:.2s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 0 25px var(--pink)}
+.btn.cyan{border-color:var(--cyan);box-shadow:0 0 12px rgba(33,230,255,.5)}
+.btn.yellow{border-color:var(--yellow);color:var(--yellow);box-shadow:0 0 12px rgba(255,230,0,.4)}
+.title{text-align:center;font-family:'Bebas Neue';font-size:clamp(42px,9vw,75px);letter-spacing:3px;margin:0 0 32px;color:var(--cyan);text-shadow:0 0 14px var(--cyan)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.card{padding:25px;border:1px solid rgba(255,43,191,.65);border-radius:18px;background:rgba(8,1,20,.72);box-shadow:inset 0 0 25px rgba(255,43,191,.06),0 0 20px rgba(255,43,191,.12)}
+.card.cyan{border-color:rgba(33,230,255,.7);box-shadow:0 0 20px rgba(33,230,255,.12)}
+.icon{font-size:40px}.label{color:var(--pink);font-weight:bold;letter-spacing:2px}.cyan .label{color:var(--cyan)}
+.value{font-size:17px;line-height:1.7;margin-top:10px}
+.features{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.feature{text-align:center;padding:15px 8px}.feature .emoji{font-size:42px}.feature h3{color:var(--yellow);font-size:13px}.feature p{font-size:11px;line-height:1.6;color:#ddd}
+.play{display:flex;align-items:center;gap:16px;padding:20px;border:1px solid var(--purple);border-radius:16px;background:rgba(140,60,255,.08)}
+.disc{width:70px;height:70px;border-radius:50%;background:radial-gradient(circle,#ff2bbf 0 8%,#05000d 9% 22%,#222 23% 70%,#111 71%);box-shadow:0 0 18px var(--pink);animation:spin 4s linear infinite paused}
+.disc.playing{animation-play-state:running}
+.wave{flex:1;height:35px;background:repeating-linear-gradient(90deg,transparent 0 6px,var(--cyan) 7px 8px,transparent 9px 13px);opacity:.65}
+.rsvp{text-align:center;padding:45px 25px;border:1px solid var(--yellow);border-radius:20px;box-shadow:0 0 25px rgba(255,230,0,.15);background:rgba(255,230,0,.04)}
+footer{text-align:center;padding:45px 20px;color:#ff79d5;font-size:12px}
+small{color:#aaa}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:700px){.grid{grid-template-columns:1fr}.features{grid-template-columns:repeat(2,1fr)}nav{justify-content:space-around}.hero{padding-left:15px;padding-right:15px}.lead{font-size:12px}}
+</style>
+</head>
+<body>
+<nav>
+<a href="#inicio">⌂ INÍCIO</a><a href="#info">◉ FESTA</a><a href="#playlist">♫ PLAYLIST</a><a href="#rsvp">✦ PRESENÇA</a><a href="#local">⌖ LOCAL</a>
+</nav>
+
+<main>
+<section id="inicio" class="hero">
+<div>
+<div class="badge">VOCÊ ESTÁ CONVIDADO PARA UMA</div>
+<div class="neon80">FESTA</div>
+<div class="script">Anos 80</div>
+<p class="lead">Prepare sua melhor produção, polainas, cores neon e muito brilho, porque vamos dançar e reviver os melhores momentos dessa década incrível!</p>
+<a class="btn" href="#info">ENTRAR NO CLIMA ⚡</a>
+</div>
+</section>
+
+<section id="info">
+<h2 class="title">INFORMAÇÕES DA FESTA</h2>
+<div class="grid">
+<div class="card"><div class="icon">⌖</div><div class="label">LOCAL</div><div class="value">Condomínio Bosque Cristalli<br>Rua Gustavo ZIMMERMANN, 2088<br>Itoupava Central</div><a class="btn" style="margin-top:16px" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Rua%20Gustavo%20ZIMMERMANN%202088%20Itoupava%20Central%20Blumenau%20SC">VER NO MAPA</a></div>
+<div class="card cyan"><div class="icon">◷</div><div class="label">HORÁRIO</div><div class="value">Início às<br><strong style="font-size:42px;color:#fff;text-shadow:0 0 15px var(--cyan)">19:00</strong></div></div>
+</div>
+</section>
+
+<section>
+<h2 class="title" style="color:var(--yellow);text-shadow:0 0 14px var(--yellow)">O QUE TE ESPERA</h2>
+<div class="features">
+<div class="feature"><div class="emoji">🕶️</div><h3>VISTA-SE</h3><p>Roupas coloridas, acessórios marcantes e muito estilo!</p></div>
+<div class="feature"><div class="emoji">📼</div><h3>MÚSICA</h3><p>Os maiores hits internacionais dos anos 80!</p></div>
+<div class="feature"><div class="emoji">🛼</div><h3>DANÇA</h3><p>Pista liberada para dançar e se divertir!</p></div>
+<div class="feature"><div class="emoji">⭐</div><h3>AMIGOS</h3><p>Gente boa, energia lá em cima e boas lembranças!</p></div>
+<div class="feature"><div class="emoji">📻</div><h3>FLASHBACK</h3><p>Reviva os melhores momentos dessa década inesquecível!</p></div>
+</div>
+</section>
+
+<section id="playlist">
+<h2 class="title">PLAYLIST FLASHBACK 80s &amp; 90s</h2>
+<div class="card" style="text-align:center;margin-bottom:18px;border-color:#21e6ff;box-shadow:0 0 25px rgba(33,230,255,.18)">
+  <div style="font-size:18px;font-weight:bold;margin-bottom:8px">🎶 TOCAR FLASHBACK</div>
+  <p style="font-size:12px;color:#ccc;margin:0 0 16px">Aperte uma vez e a música abre no próprio convite.</p>
+  <button class="btn cyan" id="flashPlay">▶ TOCAR AGORA</button>
+  <div id="flashPlayer" style="display:none;margin-top:18px;border-radius:12px;overflow:hidden">
+    <iframe
+      id="spotifyFrame"
+      src=""
+      width="100%" height="152" frameborder="0"
+      allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+      loading="eager"></iframe>
+  </div>
+  <div id="flashStatus" style="font-size:11px;color:#aaa;margin-top:10px"></div>
+</div>
+<div class="card" style="padding:18px">
+<div style="text-align:center;margin-bottom:18px">
+<strong style="font-size:20px">🎶 FLASHBACK 80s &amp; 90s</strong>
+<p style="line-height:1.6;color:#ddd">A lista completa está aqui. Toque em qualquer música para abrir diretamente a busca dela no Spotify.</p>
+</div>
+<div class="songs"><a class="song" target="_blank" href="https://open.spotify.com/search/Dancing%20Queen%20ABBA"><span>🪩</span><strong>Dancing Queen</strong><small> — ABBA</small><b>▶</b></a><a class="song" target="_blank" href="https://open.spotify.com/search/Gimme!%20Gimme!%20Gimme!%20ABBA"><span>🪩</span><strong>Gimme! Gimme! Gimme!</strong><small> — ABBA</small><b>▶</b></a><a class="song" target="_blank" href="https://open.spotify.com/search/Mamma%20Mia%20ABBA"><span>💃</span><strong>Mamma Mia</strong><small> — ABBA</small><b>▶</b></a><a class="song" target="_blank" href="https://open.spotify.com/search/Girls%20Just%20Want%20to%20Have%20Fun%20Cyndi%20Lauper"><span>🎀</span><strong>Girls Just Want to Have Fun</strong><small> — Cyndi Lauper</small><b>▶</b></a><a class="song" target="_blank" href="https://open.spotify.com/search/Take%20on%20Me%20a-ha"><span>🎸</span><strong>Take on Me</strong><small> — a-ha</small><b>▶</b></a><a class="song" target="_blank" href="https://open.spotify.com/search/I%20Wanna%20Dance%20with%20Somebody%20Whitney%20Houston"><span>💃</span><strong>I Wanna Dance with Somebody</strong><small> — Whitney Houston</small><b>▶</b></a><a class="song" target="_blank" href="https://open.spotify.com/search/Billie%20Jean%20Michael%20Jackson"><span>🌙</span><strong>Billie Jean</strong><small> — Michael Jackson</small><b>▶</b></a><a class="song" target="_blank" href="https://open.spotify.com/search/Sweet%20Dreams%20Eurythmics"><span>✨</span><strong>Sweet Dreams</strong><small> — Eurythmics</small><b>▶</b></a><a class="song" target="_blank" href="https://open.spotify.com/search/Africa%20TOTO"><span>🌍</span><strong>Africa</strong><small> — TOTO</small><b>▶</b></a><a class="song" target="_blank" href="https://open.spotify.com/search/Everybody%20Wants%20to%20Rule%20the%20World%20Tears%20for%20Fears"><span>🎹</span><strong>Everybody Wants to Rule the World</strong><small> — Tears for Fears</small><b>▶</b></a><a class="song" target="_blank" href="https://open.spotify.com/search/Footloose%20Kenny%20Loggins"><span>🔥</span><strong>Footloose</strong><small> — Kenny Loggins</small><b>▶</b></a><a class="song" target="_blank" href="https://open.spotify.com/search/I&#x27;m%20Still%20Standing%20Elton%20John"><span>⭐</span><strong>I&#x27;m Still Standing</strong><small> — Elton John</small><b>▶</b></a><a class="song" target="_blank" href="https://open.spotify.com/search/Like%20a%20Prayer%20Madonna"><span>🎤</span><strong>Like a Prayer</strong><small> — Madonna</small><b>▶</b></a><a class="song" target="_blank" href="https://open.spotify.com/search/Livin&#x27;%20on%20a%20Prayer%20Bon%20Jovi"><span>🕺</span><strong>Livin&#x27; on a Prayer</strong><small> — Bon Jovi</small><b>▶</b></a><a class="song" target="_blank" href="https://open.spotify.com/search/Every%20Breath%20You%20Take%20The%20Police"><span>🎸</span><strong>Every Breath You Take</strong><small> — The Police</small><b>▶</b></a><a class="song" target="_blank" href="https://open.spotify.com/search/Listen%20to%20Your%20Heart%20Roxette"><span>💜</span><strong>Listen to Your Heart</strong><small> — Roxette</small><b>▶</b></a><a class="song" target="_blank" href="https://open.spotify.com/search/The%20Power%20of%20Love%20Huey%20Lewis%20&amp;%20The%20News"><span>🌟</span><strong>The Power of Love</strong><small> — Huey Lewis &amp; The News</small><b>▶</b></a><a class="song" target="_blank" href="https://open.spotify.com/search/I%20Want%20It%20That%20Way%20Backstreet%20Boys"><span>💿</span><strong>I Want It That Way</strong><small> — Backstreet Boys</small><b>▶</b></a><a class="song" target="_blank" href="https://open.spotify.com/search/Wannabe%20Spice%20Girls"><span>🎤</span><strong>Wannabe</strong><small> — Spice Girls</small><b>▶</b></a><a class="song" target="_blank" href="https://open.spotify.com/search/Rhythm%20Is%20a%20Dancer%20Snap!"><span>🔥</span><strong>Rhythm Is a Dancer</strong><small> — Snap!</small><b>▶</b></a><a class="song" target="_blank" href="https://open.spotify.com/search/What%20Is%20Love%20Haddaway"><span>🎶</span><strong>What Is Love</strong><small> — Haddaway</small><b>▶</b></a><a class="song" target="_blank" href="https://open.spotify.com/search/The%20Rhythm%20of%20the%20Night%20Corona"><span>💿</span><strong>The Rhythm of the Night</strong><small> — Corona</small><b>▶</b></a><a class="song" target="_blank" href="https://open.spotify.com/search/All%20That%20She%20Wants%20Ace%20of%20Base"><span>🌈</span><strong>All That She Wants</strong><small> — Ace of Base</small><b>▶</b></a><a class="song" target="_blank" href="https://open.spotify.com/search/Tempo%20Perdido%20Legião%20Urbana"><span>🇧🇷</span><strong>Tempo Perdido</strong><small> — Legião Urbana</small><b>▶</b></a><a class="song" target="_blank" href="https://open.spotify.com/search/Meu%20Erro%20Os%20Paralamas%20do%20Sucesso"><span>🇧🇷</span><strong>Meu Erro</strong><small> — Os Paralamas do Sucesso</small><b>▶</b></a><a class="song" target="_blank" href="https://open.spotify.com/search/Rádio%20Pirata%20RPM"><span>🇧🇷</span><strong>Rádio Pirata</strong><small> — RPM</small><b>▶</b></a><a class="song" target="_blank" href="https://open.spotify.com/search/Como%20Eu%20Quero%20Kid%20Abelha"><span>🇧🇷</span><strong>Como Eu Quero</strong><small> — Kid Abelha</small><b>▶</b></a><a class="song" target="_blank" href="https://open.spotify.com/search/Toda%20Forma%20de%20Amor%20Lulu%20Santos"><span>🇧🇷</span><strong>Toda Forma de Amor</strong><small> — Lulu Santos</small><b>▶</b></a></div></div>
+<style>
+.songs{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-height:650px;overflow:auto;padding-right:4px}
+.song{display:grid;grid-template-columns:30px 1fr auto 25px;align-items:center;gap:5px;text-decoration:none;color:#fff;border:1px solid rgba(33,230,255,.22);background:rgba(10,0,22,.7);border-radius:9px;padding:11px}
+.song:hover{border-color:#21e6ff;box-shadow:0 0 12px rgba(33,230,255,.35);transform:translateY(-1px)}
+.song span{font-size:18px}.song strong{font-size:12px}.song small{font-size:10px;color:#aaa}.song b{color:#21e6ff}
+@media(max-width:700px){.songs{grid-template-columns:1fr}.song{grid-template-columns:30px 1fr 22px}.song small{grid-column:2}}
+</style>
+</section>
+
+<section id="rsvp">
+<div class="rsvp">
+<h2 class="title" style="color:var(--pink);text-shadow:0 0 14px var(--pink);margin-bottom:10px">CONFIRME SUA PRESENÇA!</h2>
+<p>Digite seu nome e confirme pelo WhatsApp. 💖</p>
+<div style="max-width:500px;margin:22px auto">
+<input id="guestName" type="text" placeholder="Seu nome" style="width:100%;padding:15px;border-radius:9px;border:1px solid var(--pink);background:#080014;color:white;font-family:inherit;font-size:15px">
+</div>
+<button class="btn yellow" onclick="rsvp()">QUERO CONFIRMAR ✦</button>
+<p id="rsvpMsg" style="color:var(--cyan);margin-top:20px"></p>
+<p style="font-size:11px;color:#aaa;margin-top:18px">
+Ao confirmar, o WhatsApp abrirá uma mensagem pronta para o anfitrião.
+</p>
+</div>
+</section>
+
+<section id="local">
+<h2 class="title">LOCALIZAÇÃO</h2>
+<div class="card" style="text-align:center">
+<div class="icon">📍</div>
+<div class="value"><strong>Condomínio Bosque Cristalli</strong><br>Rua Gustavo ZIMMERMANN, 2088<br>Itoupava Central</div>
+<a class="btn cyan" target="_blank" href="https://www.google.com/maps/search/?api=1&query=Condom%C3%ADnio%20Bosque%20Cristalli%20Rua%20Gustavo%20ZIMMERMANN%202088%20Itoupava%20Central%20Blumenau%20SC">ABRIR LOCALIZAÇÃO</a>
+</div>
+</section>
+</main>
+
+<footer>⚡ PREPARE-SE PARA VOLTAR NO TEMPO E FAZER HISTÓRIA! ⚡<br><br><small>Convite virtual • Festa Anos 80</small></footer>
+
+<script>
+const hostWhatsApp = "5547933813422"; // COLOQUE AQUI o WhatsApp do anfitrião com DDI + DDD, só números.
+const flashPlay=document.getElementById('flashPlay');
+if(flashPlay){
+  flashPlay.onclick=()=>{
+    const box=document.getElementById('flashPlayer');
+    const frame=document.getElementById('spotifyFrame');
+    const status=document.getElementById('flashStatus');
+    box.style.display='block';
+    // Spotify's official embed player; autoplay is requested from the user's click.
+    frame.src='https://open.spotify.com/embed/track/4y1LsJpmMti1PfRQV9AWWe?utm_source=generator&theme=0&autoplay=1';
+    flashPlay.textContent='♫ TOCANDO';
+    status.textContent='Girls Just Want to Have Fun — Cyndi Lauper';
+    box.scrollIntoView({behavior:'smooth',block:'center'});
+  };
+}
+
+function rsvp(){
+ const name=document.getElementById('guestName').value.trim();
+ const msg=document.getElementById('rsvpMsg');
+ if(!name){msg.textContent='⚡ Digite seu nome primeiro!';return;}
+ if(!hostWhatsApp){
+   msg.textContent='⚠️ O site está pronto, mas falta cadastrar o WhatsApp do anfitrião.';
+   return;
+ }
+ const text=encodeURIComponent('🎉 CONFIRMAÇÃO — FESTA ANOS 80%0A%0ANome: '+name+'%0A%0AConfirmo minha presença! 🕺💃');
+ window.open('https://wa.me/'+hostWhatsApp+'?text='+text,'_blank');
+ msg.textContent='🎉 Abrindo o WhatsApp para confirmar!';
+}
+</script>
+</body>
+</html>
